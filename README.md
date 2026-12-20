@@ -1,32 +1,17 @@
-### john58323 here 👋
+# Ari Nugraha
 
-Writing code, breaking things, and learning something new every day. Based in Indonesia.
+Backend engineer based in Bandung. I build internal tools and write about
+distributed systems, queues and boring infrastructure.
 
-<table>
-<tr>
-<td valign="top" width="55%">
+## Current work
+- Service mesh migration notes (internal)
+- A tiny Go CLI for log tailing
+- Learning Rust on weekends
 
-- 📝 I keep notes about open-source contributions
-- 💬 Ask me about Go
-- 🎯 This year's goal: ship something every month
-- 📚 Currently reading whatever the docs link to
-- 🌍 Based in Indonesia
+## Repos
+- `dotfiles` - shell + editor setup I actually use
+- snippets and experiment branches elsewhere
 
-<img src="https://img.shields.io/badge/JavaScript-39d353?style=for-the-badge&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Go-39d353?style=for-the-badge&logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/Docker-39d353?style=for-the-badge&logoColor=white" alt="Docker" />
-
-</td>
-<td valign="top" width="45%">
-
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=john58323&layout=compact&langs_count=8&hide_border=true&theme=gruvbox" alt="Top languages" />
-
-<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=john58323&hide_border=true&theme=github" alt="Contribution graph" />
-
-</td>
-</tr>
-</table>
-
----
-
-<img src="https://img.shields.io/github/followers/john58323?label=Followers&style=social" alt="Followers" /> <a href="https://github.com/john58323"><img src="https://img.shields.io/badge/GitHub-@john58323-39d353?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<sub>Drop a star if any of my repos helps you.</sub>
+## Contact
+- Blog: https://john58323.github.io/notes
+- Issues/PRs are the best way to reach me.
